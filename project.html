@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <h1>My Portfolio</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="product.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section>
+  <h2>My Projects</h2>
+
+  <div class="projects-grid">
+
+    <a href="#" class="project-card" data-project="todo">
+      <img src="assets/images/todo.png" alt="To-Do App Screenshot">
+      <h3>To-Do App</h3>
+      <p>Task manager with LocalStorage</p>
+    </a>
+
+    <a href="product.html" class="project-card">
+      <img src="assets/images/product.png" alt="Product Listing Screenshot">
+      <h3>Product Listing App</h3>
+      <p>Filter & sort products dynamically</p>
+    </a>
+
+    <a href="#" class="project-card" data-project="portfolio">
+      <img src="assets/images/portfolio.png" alt="Portfolio Screenshot">
+      <h3>Portfolio Website</h3>
+      <p>Responsive multi-page portfolio</p>
+    </a>
+
+  </div>
+</section>
+
+<div id="projectModal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeModal">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 My Portfolio</p>
+</footer>
+
+<script src="js/sw.js"></script>
+<script src="js/modal.js"></script>
+</body>
+</html>

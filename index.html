@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adity Kumari | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <h1>Adity Kumari</h1>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="projects.html">Projects</a>
+  <a href="product.html">Products</a>
+  <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<section>
+  <h1>Hi, I'm Adity</h1>
+  <p>Front-End Developer learning by building real projects.</p>
+</section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+  
+<div id="projectModal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeModal">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+    <div class="projects-grid">
+
+      <a class="project-card" href="#" data-project="todo">
+        <img src="images/todo.png" alt="To-Do App" loading="lazy" />
+        <h3>To-Do App</h3>
+        <p>LocalStorage-based task manager</p>
+      </a>
+
+      <a class="project-card" href="#" data-project="product">
+        <img src="images/product.png" alt="Product Listing" loading="lazy" />
+        <h3>Product Listing</h3>
+        <p>Filter & sort products dynamically</p>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: aditykumari12611@gmail.com</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Adity Kumari</p>
+</footer>
+
+<script src="app.js" defer></script>
+<script src="js/sw.js"></script>
+<script src="js/modal.js"></script>
+</body>
+</html>
